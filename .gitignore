@@ -51,6 +51,8 @@ coverage.xml
 .hypothesis/
 .pytest_cache/
 cover/
+.ipynb_checkpoints/
+data_prepared/weather_cache/
 
 # Translations
 *.mo
