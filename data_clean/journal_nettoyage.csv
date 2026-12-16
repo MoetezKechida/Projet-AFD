@@ -1,0 +1,3 @@
+étape,lignes avant,lignes après,lignes supprimées,action
+Doublons,10000,10000,0,suppression (garde la 1re occurrence)
+Vols annulés / déroutés,10000,9836,164,"suppression (122 annulés, 42 déroutés)"
