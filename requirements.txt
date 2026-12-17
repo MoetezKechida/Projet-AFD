@@ -1,0 +1,7 @@
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.2
+requests>=2.28
+airportsdata>=20230101
+matplotlib>=3.6
+ipykernel
